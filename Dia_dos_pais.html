@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz Dia dos Pais</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #e0f0ff;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 20px;
+      text-align: center;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4rem;
+      margin-bottom: 15px;
+      color: #cce6ff;
+      text-shadow:
+        2px 2px 5px rgba(0,0,50,0.7),
+        0 0 10px #66a3ff,
+        0 0 20px #66a3ff,
+        0 0 30px #66a3ff;
+      animation: glow 2.5s ease-in-out infinite alternate;
+    }
+
+    #message {
+      font-size: 1.6rem;
+      max-width: 700px;
+      line-height: 1.5;
+      font-style: italic;
+      color: #d9eaff;
+      text-shadow: 1px 1px 4px rgba(0,0,50,0.5);
+      margin-bottom: 40px;
+      white-space: pre-line;
+    }
+
+    #quote {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: #b3d1ff;
+      margin-top: 20px;
+      text-shadow: 1px 1px 3px #235d9c;
+      animation: fadeInUp 3s ease forwards;
+      opacity: 0;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 1rem;
+      color: #cce6ff;
+      font-weight: 600;
+      user-select: none;
+      letter-spacing: 1px;
+      text-shadow: 0 0 5px #235d9c;
+    }
+
+    /* Animações */
+
+    @keyframes glow {
+      0% {
+        text-shadow:
+          2px 2px 5px rgba(0,0,50,0.7),
+          0 0 10px #66a3ff,
+          0 0 20px #66a3ff,
+          0 0 30px #66a3ff;
+      }
+      100% {
+        text-shadow:
+          2px 2px 5px rgba(0,0,80,0.9),
+          0 0 20px #99bbff,
+          0 0 30px #99bbff,
+          0 0 40px #99bbff;
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Feliz Dia dos Pais!</h1>
+
+  <div id="message">
+    Pai, quero agradecer por todo amor, apoio e força que você sempre me deu.
+    <br><br>
+    Você é meu herói, meu exemplo e minha inspiração diária.
+    <br><br>
+    Que seu dia seja tão especial quanto você é para mim. Te amo! 💙
+  </div>
+
+  <div id="quote">
+    "Ser pai é plantar raízes, é ensinar a voar."
+  </div>
+
+  <footer>Feito com ❤️ para o melhor pai</footer>
+
+</body>
+</html>
+
+
